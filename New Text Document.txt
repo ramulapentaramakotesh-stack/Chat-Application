@@ -1,0 +1,9 @@
+//CLIENT SIDE
+
+import java.net.*;
+import java.io.*;
+
+public class ClientSide {
+public static void main(String[] args) {
+Socket socket = new Socket("localhost" , 55555);
+PrintWriter out = new PrintWriter(socket.getOutputStream())
